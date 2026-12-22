@@ -19,15 +19,15 @@ export default function PhotosSection() {
       <div className="max-w-6xl mx-auto">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 reveal-up">
           <div>
-            <span className="font-mono-spec text-[11px] font-semibold uppercase tracking-wider accent-text block mb-1">
+            {/* <span className="font-mono-spec text-[11px] font-semibold uppercase tracking-wider accent-text block mb-1">
               UGC Photos &amp; Product Stills
-            </span>
+            </span> */}
             <h2 className="font-display text-2xl sm:text-4xl font-bold display-tight text-main leading-tight">
-              Studio-lit product visuals.
+              UGC Photos
             </h2>
           </div>
 
-          <div className="inline-flex flex-wrap items-center gap-1.5 p-1 rounded-full bento-card self-start md:self-auto">
+          {/* <div className="inline-flex flex-wrap items-center gap-1.5 p-1 rounded-full bento-card self-start md:self-auto">
             {PHOTO_FILTERS.map((f) => (
               <button
                 key={f.key}
@@ -40,7 +40,7 @@ export default function PhotosSection() {
                 {f.label}
               </button>
             ))}
-          </div>
+          </div> */}
         </div>
 
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 reveal-up">

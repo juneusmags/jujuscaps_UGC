@@ -17,7 +17,7 @@ export const BIO_CHAPTERS = [
     ],
     screen: {
       type: 'image',
-      src: '/images/DSC00897.JPG',
+      src: 'images/DSC00897.JPG',
       topBadge: 'Juneus Magsakay',
       hookLabel: '00:00–00:03 • HOOK OVERLAY',
       quote: '"Founder, JujusCaptures • Est. 2018"',
@@ -37,7 +37,7 @@ export const BIO_CHAPTERS = [
     ],
     screen: {
       type: 'video',
-      src: '/images/FD6A1F37-F489-4043-ACF4-1C4A27F3D45C.MP4',
+      src: 'images/FD6A1F37-F489-4043-ACF4-1C4A27F3D45C.MP4',
       alt: 'Mobile productivity app walkthrough',
       fallback: 'https://placehold.co/600x1066/121621/F2F4F8?text=App+Walkthrough',
       topBadge: 'Apple Tech & Dev',
@@ -60,7 +60,7 @@ export const BIO_CHAPTERS = [
     ],
     screen: {
       type: 'video',
-      src: "public/images/Final.mp4",
+      src: "images/Final.mp4",
       alt: 'Dancer and choreographer in motion',
       fallback: 'https://placehold.co/600x1066/121621/F2F4F8?text=Dancer+%26+Choreographer',
       topBadge: 'Dancer & Choreographer',
@@ -82,7 +82,7 @@ export const BIO_CHAPTERS = [
     ],
     screen: {
       type: 'video',
-      src: '/images/F8FABB76-1E6F-4DE9-AD4D-C8189405CFA4.MP4',
+      src: 'images/F8FABB76-1E6F-4DE9-AD4D-C8189405CFA4.MP4',
       alt: 'Dog dad lifestyle with Phoenix',
       fallback: 'https://placehold.co/600x1066/121621/F2F4F8?text=Dog+Dad+%26+Phoenix',
       topBadge: 'Dog Dad • Phoenix',
@@ -104,7 +104,7 @@ export const BIO_CHAPTERS = [
     ],
     screen: {
       type: 'video',
-      src: '/images/4BEEFC57-1E31-4895-A30A-AE251B731377.mp4',
+      src: 'images/4BEEFC57-1E31-4895-A30A-AE251B731377.mp4',
       alt: '',
       fallback: 'https://placehold.co/600x1066/121621/F2F4F8?text=DMV+%26+Remote',
       topBadge: 'DMV • Remote',
@@ -117,7 +117,7 @@ export const BIO_CHAPTERS = [
 
 export const VIDEO_GALLERY = [
   {
-    title: 'TTartisan',
+    title: 'Tamron',
     category: 'UGC',
     label: 'Camera Lens',
     badge: '9:16 • 0:24',
@@ -125,33 +125,34 @@ export const VIDEO_GALLERY = [
     desc: '',
     poster: '',
     thumb: '',
-    fallback: '',
-    src: '/images/C0018_2.mp4',
+    fallback: 'https://placehold.co/600x1066/121621/F2F4F8?text=Juneus+Magsakay',
+    src: 'images/C0018_2.mp4',
+  },
+  {
+    title: 'Owala',
+    category: 'journey',
+    label: 'Water Bottle',
+    badge: '9:16 • 0:18',
+    meta: '9:16 • 0:18 ',
+    desc: '',
+    poster: '',
+    thumb: '',
+    fallback: 'https://placehold.co/600x1066/121621/F2F4F8?text=Juneus+Magsakay',
+    src: 'images/Owala.mp4',
   },
   {
     title: 'Rode',
-    category: 'UGC Unboxing',
+    category: 'UGC',
     label: 'Wireless Mics',
     badge: '9:16 • 0:30',
     meta: '9:16 • 0:30 • Tech & Gear',
     desc: '',
     poster: '',
     thumb: '',
-    fallback: '',
-    src: '',
+    fallback: 'https://placehold.co/600x1066/121621/F2F4F8?text=Juneus+Magsakay',
+    src: 'images/rode.mp4',
   },
-  {
-    title: 'UGC Journey',
-    category: 'journey',
-    label: 'Documentation',
-    badge: '9:16 • 0:18',
-    meta: '9:16 • 0:18 ',
-    desc: '',
-    poster: '',
-    thumb: '',
-    fallback: '',
-    src: '',
-  },
+  
   {
     title: 'OMA',
     category: 'clothing / fashion',
@@ -161,7 +162,7 @@ export const VIDEO_GALLERY = [
     desc: 'Natural-light storytelling reel paced to music for organic reach and direct-response conversions.',
     poster: '',
     thumb: '',
-    fallback: '',
+    fallback: 'https://placehold.co/600x1066/121621/F2F4F8?text=Juneus+Magsakay',
     src: '',
   },
 ];
@@ -176,7 +177,7 @@ export const PHOTO_GALLERY = [
     desc: 'High-contrast studio product frame highlighting anodized metallic textures and soft key-light roll-off for paid social and PDP hero slots.',
     thumb: '',
     src: '',
-    fallback: '',
+    fallback: 'https://placehold.co/600x1066/121621/F2F4F8?text=Juneus+Magsakay',
   },
   {
     title: 'Face Wash thing',
@@ -187,7 +188,7 @@ export const PHOTO_GALLERY = [
     desc: 'Precision creator desk composition designed for hardware launches, Amazon A+ modules, and retargeting carousels.',
     thumb: '',
     src: '',
-    fallback: '',
+    fallback: 'https://placehold.co/600x1066/121621/F2F4F8?text=Juneus+Magsakay',
   },
   {
     title: 'Books Content Thing',
@@ -198,7 +199,7 @@ export const PHOTO_GALLERY = [
     desc: 'Clean commercial studio setup graded in DaVinci Resolve for accurate packaging color and crisp label legibility.',
     thumb: '',
     src: '',
-    fallback: '',
+    fallback: 'https://placehold.co/600x1066/121621/F2F4F8?text=Juneus+Magsakay',
   },
   {
     title: 'Dance thing?',
@@ -209,7 +210,7 @@ export const PHOTO_GALLERY = [
     desc: 'Natural window-lit lifestyle still emphasizing dial clarity and authentic everyday wearability.',
     thumb: '',
     src: '',
-    fallback: '',
+    fallback: 'https://placehold.co/600x1066/121621/F2F4F8?text=Juneus+Magsakay',
   },
 ];
 

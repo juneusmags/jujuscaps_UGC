@@ -9,12 +9,10 @@ export default function WhyMeSection() {
             Why Me?
           </span>
           <h2 className="font-display text-2xl sm:text-3xl font-bold display-tight text-main leading-tight">
-            Visuals are only the surface of what I do. Sure, 
-            I can direct cinema-grade videos and compose clean, studio-lit product photography—but 
-            aesthetics aren't the end goal. With years of experience behind the camera and a technical 
-            problem-solving background, I combine analytical creative direction with consumer psychology to 
-            engineer content that disarms ad fatigue, de-risks the purchase, and converts your ideal viewer into a 
-            paying customer.
+            Visuals are only the surface of what I do. 
+            Sure, I can take "cinematic" videos and high quality photos but aesthetics 
+            aren't the end goal. With years of experience behind the camera and a technical problem-solving background, 
+            I use strategy and psychology to turn scrolls into trust and then trust into conversions
           </h2>
         </div>
 

@@ -9,6 +9,33 @@ export default function BioCarousel() {
   const [activeChapter, setActiveChapter] = useState(0);
   const [reelPlaying, setReelPlaying] = useState(true);
 
+/////////////////SWIPE FEATURES
+  const touchStartX = useRef(0);
+  const touchEndX = useRef(0);
+  const minSwipeDistance = 45;
+
+  const handleTouchStart = (e) => {
+    touchEndX.current = 0;
+    touchStartX.current = e.targetTouches[0].clientX;
+  };
+
+  const handleTouchMove = (e) => {
+    touchEndX.current = e.targetTouches[0].clientX;
+  };
+
+  const handleTouchEnd = () => {
+    if (!touchEndX.current) return;
+    const distance = touchStartX.current - touchEndX.current;
+
+    if (distance > minSwipeDistance) {
+      // Swiped left -> next slide
+      setActiveChapter((prev) => Math.min(prev + 1, BIO_CHAPTERS.length - 1));
+    } else if (distance < -minSwipeDistance) {
+      // Swiped right -> previous slide
+      setActiveChapter((prev) => Math.max(prev - 1, 0));
+    }
+  };
+/////////////////////////////// SWIPE FEATURES END
   useEffect(() => {
     let rafId;
     let curX = 0, tgtX = 0;
@@ -104,10 +131,10 @@ export default function BioCarousel() {
         <div className="relative w-full max-w-6xl mx-auto h-full px-4 sm:px-8 flex flex-col md:flex-row items-center justify-center">
           {/* Mobile Header & Pills */}
           <div className="md:hidden text-center mb-4">
-            <span className="font-mono-spec text-[11px] font-semibold uppercase tracking-wider accent-text block mb-1">
+            {/* <span className="font-mono-spec text-[11px] font-semibold uppercase tracking-wider accent-text block mb-1">
               Biography &amp; Showcase
-            </span>
-            <h2 className="font-display text-xl font-bold display-tight text-main mb-2.5">Meet Juneus.</h2>
+            </span> */}
+            <h2 className="font-display text-xl font-bold display-tight text-main mb-2.5">Meet Juneus</h2>
             <div className="inline-flex flex-wrap justify-center gap-1.5 p-1 rounded-full bento-card">
               {BIO_CHAPTERS.map((ch) => (
                 <button
@@ -160,7 +187,9 @@ export default function BioCarousel() {
           ))}
 
           {/* Titanium iPhone Pro Hardware */}
-          <div ref={rigRef} className="iphone-3d-rig">
+          <div ref={rigRef} className="iphone-3d-rig touch-pan-y" onTouchStart={handleTouchStart}
+  onTouchMove={handleTouchMove}
+  onTouchEnd={handleTouchEnd}>
             <div className={`titanium-chassis ${reelPlaying ? '' : 'is-paused'}`}>
               <span className="hw-btn hw-action" aria-hidden="true" />
               <span className="hw-btn hw-vol-up" aria-hidden="true" />
