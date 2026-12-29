@@ -51,7 +51,7 @@ export default function PhotosSection() {
             >
               <div className="relative aspect-[4/5] overflow-hidden bg-black/5">
                 <img
-                  src={photo.thumb}
+                  src={photo.src}
                   alt={photo.title}
                   onError={(e) => { e.currentTarget.src = photo.fallback; }}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
